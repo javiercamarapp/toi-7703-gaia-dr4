@@ -1,0 +1,7 @@
+numpy
+scipy
+astropy
+pandas
+matplotlib
+batman-package
+triceratops==1.1.0

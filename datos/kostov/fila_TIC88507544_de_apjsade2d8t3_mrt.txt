@@ -1,0 +1,39 @@
+Title: The TESS Ten Thousand Catalog: 10,001 uniformly-vetted and
+    -validated Eclipsing Binary Stars detected in Full-Frame Image
+    data by machine learning and analyzed by citizen scientists
+Authors: Kostov V.B., Powell B.P., Fornear A.U., Di Fraia M.Z., Gagliano R.,
+    Jacobs T.L., de Lambilly J.S., Durantini Luca H.A., Majewski S.R.,
+    Omohundro M., Orosz J., Rappaport S.A., Salik R., Short D., Welsh W.,
+    Alexandrov S., da Silva C.M., Dunning E., Guhne G., Huten M., Hyogo M.,
+    Iannone D., Lee S., Magliano C., Sharma M., Tarr A., Yablonsky J.,
+    Acharya S., Adams F., Barclay T., Montet B.T., Mullally S.,
+    Olmschenk G., Prsa A., Quintana E., Wilson R., Balcioglu H., Kruse E.,
+    The Eclipsing Binary Patrol Collaboration
+Table: Parameters of the 7936 new EBs
+================================================================================
+Byte-by-byte Description of file: apjsade2d8t3_mrt.txt
+--------------------------------------------------------------------------------
+   Bytes Format Units Label      Explanations
+--------------------------------------------------------------------------------
+   1- 10 I10    ---   TIC        TESS Input catalog
+  12- 23 F12.8  deg   RAdeg      Right Ascension, decimal degrees (J2000)
+  25- 36 F12.8  deg   DEdeg      Declination, decimal degrees (J2000)
+  38- 43 F6.3   mag   Tmag       TESS magnitude
+  45- 53 F9.6   d     Per        Period
+  55- 63 F9.4   d     T0-pri     T0, Minimum brightness, Primary, BJD-2457000
+  65- 67 I3     10-3  Depth-pri  ?="" Eclipse median depth, primary, parts-per-thousand
+  69- 72 F4.1   h     Dur-pri    ?="" Eclipse median duration, primary, hours
+  74- 82 F9.4   d     T0-sec     ?="" T0, Minimum brightness, Secondary, BJD-2457000
+  84- 87 F4.2   ---   Phase      ?="" Secondary Phase
+  89- 94 F6.2   10-3  Depth-sec  ?="" Eclipse median depth, secondary, parts-per-thousand
+  96- 99 F4.1   h     Dur-sec    ?="" Eclipse median duration, secondary, hours
+ 101-102 I2     ---   Sectors    TESS Sectors available at time of writing
+ 104-108 F5.2   ---   RUWE       ?="" Gaia DR3 renormalized unit weight error
+ 110-117 F8.4   ---   AEN        ?="" Gaia DR3 astrometric excess noise
+ 119-131 F13.4  ---   AENS       ?="" Gaia DR3 astrometric excess noise sig
+ 133-137 I5     K     Teff       ?="" Surface effective temperature
+ 139-250 A112   ---   Com        Comments (1)
+--------------------------------------------------------------------------------
+Note (1): pETVs = potential eclipse timing variations
+--------------------------------------------------------------------------------
+  88507544  47.77061812 -29.75792234 12.15   4.304655 1431.1618  25  2.8 1424.7050 0.50  24.    2.8  2  1.03   0.0582        6.1319                                                                                                                        
